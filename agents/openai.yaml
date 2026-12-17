@@ -1,4 +1,0 @@
-interface:
-  display_name: "Tableros PedidosYa"
-  short_description: "Diseño y datos consistentes para tableros PedidosYa"
-  default_prompt: "Usá $peya-dashboards para crear o ajustar este tablero de PedidosYa respetando sus nombres y validando la semántica de los datos."
